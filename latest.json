@@ -6,5 +6,13 @@
     "size": 9457544,
     "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.40",
     "updatedAt": "2026-12-17T03:00:16Z"
+  },
+  "windows_setup": {
+    "version": "0.0.41",
+    "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.0.41/SoundLink-0.0.41-win-x64-setup.zip",
+    "sha256": "5a191904c9c1c00f776eee0e5f51ddbb13e3f697db8ac8925637e442ad56380e",
+    "size": 5851027,
+    "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.41",
+    "updatedAt": "2026-12-17T03:16:54Z"
   }
 }
