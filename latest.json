@@ -1,11 +1,11 @@
 {
   "windows_portable": {
-    "version": "0.0.40",
-    "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.0.40/SoundLink-0.0.40-win-x64-portable.exe",
-    "sha256": "6bfcadd1468e1336970a484a88b581c0e3320be803c728b247d94b669bd81ba6",
-    "size": 9457544,
-    "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.40",
-    "updatedAt": "2026-12-17T03:00:16Z"
+    "version": "0.0.41",
+    "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.0.41/SoundLink-0.0.41-win-x64-portable.zip",
+    "sha256": "566d688304eb78da8401c1bb01d13d05e2ca09a15c100d3360792fa5d6c8e759",
+    "size": 5321648,
+    "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.41",
+    "updatedAt": "2026-12-17T03:21:06Z"
   },
   "windows_setup": {
     "version": "0.0.41",
