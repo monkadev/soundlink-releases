@@ -16,11 +16,11 @@
     "updatedAt": "2026-12-19T12:07:57Z"
   },
   "switch_zip": {
-    "version": "0.0.88",
-    "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.0.88/SoundLink-Switch-0.0.88.zip",
-    "sha256": "146c510c6657a8a6cd1d69aa261fa8a2fc9e405fd929a07e1fc2f493d6c2cbcf",
-    "size": 7781027,
-    "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.88",
-    "updatedAt": "2026-12-19T11:26:28Z"
+    "version": "0.0.89",
+    "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.0.89/SoundLink-Switch-0.0.89.zip",
+    "sha256": "d6f7786ab3a9aedcc56cc1095ae8d2bb5759bc4d06627602469ac01bff94e46b",
+    "size": 7780467,
+    "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.0.89",
+    "updatedAt": "2026-12-19T12:10:00Z"
   }
 }
