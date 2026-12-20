@@ -10,10 +10,10 @@
   "windows_setup": {
     "version": "0.1.24",
     "url": "https://github.com/monkadev/soundlink-releases/releases/download/v0.1.24/SoundLink-0.1.24-win-x64-setup.zip",
-    "sha256": "04ca241cc57b6c8ed6dc653f780262395e7482b6fe0645d2223e893670c3792e",
-    "size": 5988528,
+    "sha256": "bfca435674185d035c0d8eb28a6f1885bc8a5ea494c3fdfab0beef9f9fc28d20",
+    "size": 5986147,
     "notesUrl": "https://github.com/monkadev/soundlink-releases/releases/tag/v0.1.24",
-    "updatedAt": "2026-12-20T05:33:11Z"
+    "updatedAt": "2026-12-20T06:00:13Z"
   },
   "switch_zip": {
     "version": "0.1.24",
